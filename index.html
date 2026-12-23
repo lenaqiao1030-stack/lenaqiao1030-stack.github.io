@@ -217,8 +217,8 @@ input[type=range]{-webkit-appearance:none;appearance:none;width:100%;height:32px
 @media(max-width:900px){.trkg{grid-template-columns:1fr;gap:28px}.trk{padding:18px;font-size:16px;min-height:530px}.trk li{grid-template-columns:58px 1fr}.tsteps b{font-size:17px}}
 #trk small{position:static;display:block;margin-top:2px;opacity:1}#trk .tlu{margin:10px auto 0 0}#trk .tme{margin:0 0 0 auto}#trk .tsum{width:auto;margin:22px 0 0;position:static}
 #trk{display:block;overflow:hidden;box-sizing:border-box}#trk .tsum{margin-top:22px}@media(max-width:900px){.lm .bub b{margin-top:2px}.lm .bub{line-height:1.35}.lm .bub b{line-height:1.4}}
-.clipg{display:grid;grid-template-columns:1.05fr auto;gap:56px;align-items:center}.clipg>*{min-width:0}#clipv{display:block;height:min(70svh,640px);width:auto;aspect-ratio:4/5;border-radius:20px;background:#0b151a}
-@media(max-width:900px){.clipg{grid-template-columns:1fr;gap:24px}#clipv{width:100%;height:auto}}
+.clipg{display:grid;grid-template-columns:minmax(250px,310px) 1fr;gap:48px;align-items:center}.clipg>*{min-width:0}#clipv{display:block;width:100%;height:auto;aspect-ratio:16/9;object-fit:cover;border-radius:20px;background:#0b0d18}@media(min-width:901px){#clip h2{font-size:min(3.5vw,50px)}}
+@media(max-width:900px){.clipg{grid-template-columns:1fr;gap:24px}#clipv.tall{aspect-ratio:9/16;max-height:82svh;width:auto;max-width:100%;margin:0 auto}}
 @media(min-width:901px) and (max-height:780px){#riverbit h2{font-size:40px}#riverbit .rbhead img{height:96px}#riverbit .big{font-size:19px}}
 </style></head><body>
 <a class="skip" href="#who">跳到正文</a>
@@ -295,7 +295,7 @@ input[type=range]{-webkit-appearance:none;appearance:none;width:100%;height:32px
 
 <section class="scr " id="judge" data-l="当一次 Lumi"><div class="wrap fitme"><div class="jh"><h2>换你来当 Lumi：这件事，该怎么通知用户？</h2><p class="jscore" id="jScore" aria-live="polite">0 / 4</p></div><p class="lead">先看发生了什么，再从下面三种通知方式里点一种。选完会告诉你 Lumi 怎么做。</p><div class="jcard" id="jCard"></div></div></section>
 
-<section class="scr " id="clip" data-l="60 秒短片"><div class="wrap fitme"><div class="clipg"><div><h2>没时间试用？先看 60 秒</h2><p class="lead">交代一件事以后，Lumi 怎么跟进，什么时候安静，什么时候来问你。</p><ol class="tsteps"><li><b>没有新消息，只留记录，不打扰</b></li><li><b>资料做好了，放回目标下面</b></li><li><b>影响安排的变化，才来问你</b></li></ol><p class="tnote">短片没有声音，字幕写全了。画面来自真实界面，回答是预设的，大会改期是模拟的。</p></div><video id="clipv" controls playsinline preload="metadata" poster="lumi-60s.jpg" width="1080" height="1350" aria-label="Lumi 60 秒演示短片，无声，有字幕"><source src="lumi-60s.mp4" type="video/mp4"></video></div></div></section>
+<section class="scr " id="clip" data-l="宣传片"><div class="wrap fitme"><div class="clipg"><div><h2><span class="nb">没时间试用？</span><span class="nb">先看 72 秒</span></h2><p class="lead">你忙你的，Lumi 替你去看。没变化不打扰，要你定的才来问。</p><p class="tnote">有配乐，静音也能看懂。画面照着产品重新画过，不是录屏；会议、改期和次数是演示数据，新闻是真的。</p></div><video id="clipv" controls playsinline preload="metadata" poster="lumi-film.jpg" width="1920" height="1080" aria-label="Lumi 宣传片，72 秒，有配乐，关键内容都有字幕"><source src="lumi-film.mp4" type="video/mp4"></video></div></div><script>(()=>{const v=document.getElementById('clipv');if(matchMedia('(max-width:900px) and (orientation:portrait)').matches){v.width=1080;v.height=1920;v.className='tall';v.poster='lumi-film-v.jpg';v.innerHTML='<source src="lumi-film-v.mp4" type="video/mp4">';v.load()}})()</script></section>
 
 <section class="scr " id="try" data-l="试用 Lumi"><div class="wrap fitme"><div class="trkg"><div><h2>交代一句，它就一直替你盯着</h2><p class="lead">这是 Lumi 最有价值的地方：没消息时不打扰，有结果才交给你。图里是一例；线上演示里，它查了 28 次，只问你 6 次。</p>
 <ol class="tsteps"><li><b>打开后不用点，约 95 秒自动演完</b></li><li><b>看完点“自己来一遍”，换你来操作</b></li><li><b>重点看它什么时候问你，什么时候安静</b></li></ol>
