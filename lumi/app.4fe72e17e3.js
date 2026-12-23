@@ -272,7 +272,7 @@ ul { margin: 0; padding: 0; list-style: none; }
 /* glass */
 main > section, main > article, .board-cols > div > section, .card, [role="dialog"], .toast, nav, .lumi-chat, .lumi-sheet, .lumi-tip, .lumi-pill {
   background: var(--color-surface);
-  -webkit-backdrop-filter: var(--glass-blur); backdrop-filter: var(--glass-blur);
+  -webkit-backdrop-filter: blur(26px) saturate(1.6); backdrop-filter: blur(26px) saturate(1.6);
   border: var(--hairline) solid var(--color-rim);
   box-shadow: inset 0 1px 0 var(--color-hi), 0 24px 60px var(--color-shadow);
 }
@@ -434,7 +434,7 @@ details:not(.menu):not(.hint)[open] > summary::before { transform: rotate(90deg)
 }
 .reminders { margin-bottom: var(--space-md); }
 .reminder {
-  background: var(--color-surface); -webkit-backdrop-filter: var(--glass-blur); backdrop-filter: var(--glass-blur);
+  background: var(--color-surface); -webkit-backdrop-filter: blur(26px) saturate(1.6); backdrop-filter: blur(26px) saturate(1.6);
   border: var(--hairline) solid var(--color-rim); color: var(--color-text); border-radius: var(--radius);
   padding: 0.6rem 0.75rem 0.6rem 1.1rem; margin-bottom: var(--space-sm);
 }
@@ -443,7 +443,7 @@ details:not(.menu):not(.hint)[open] > summary::before { transform: rotate(90deg)
 /* suggestions */
 .suggestions { background: transparent !important; border: 0 !important; box-shadow: none !important; padding: 0 !important; -webkit-backdrop-filter: none !important; backdrop-filter: none !important; }
 .suggestion {
-  background: var(--color-surface); -webkit-backdrop-filter: var(--glass-blur); backdrop-filter: var(--glass-blur);
+  background: var(--color-surface); -webkit-backdrop-filter: blur(26px) saturate(1.6); backdrop-filter: blur(26px) saturate(1.6);
   border: var(--hairline) solid var(--color-rim); border-radius: var(--radius); padding: 1rem 1.3rem; margin-bottom: var(--space-sm);
   box-shadow: inset 0 1px 0 var(--color-hi), 0 18px 44px var(--color-shadow);
 }
@@ -547,7 +547,7 @@ details:not(.menu):not(.hint)[open] > summary::before { transform: rotate(90deg)
   position: fixed; right: var(--space-lg); bottom: var(--space-lg); z-index: 6;
   display: flex; flex-direction: column; gap: 0.1rem; max-width: 17rem;
   padding: 0.85rem 1.2rem 0.85rem 2.9rem; border-radius: 1.4rem 1.4rem 0.4rem 1.4rem;
-  background: var(--color-surface); -webkit-backdrop-filter: var(--glass-blur); backdrop-filter: var(--glass-blur);
+  background: var(--color-surface); -webkit-backdrop-filter: blur(26px) saturate(1.6); backdrop-filter: blur(26px) saturate(1.6);
   border: var(--hairline) solid var(--color-rim); color: var(--color-text); text-decoration: none;
   font-size: var(--font-size-small); line-height: 1.5;
   box-shadow: inset 0 1px 0 var(--color-hi), 0 16px 40px var(--color-shadow);
@@ -593,7 +593,7 @@ main > .msg-user, main > .msg-lumi { box-shadow: none; }
 body[data-page="hidden"] main > form:last-of-type:has(textarea) {
   display: flex; gap: var(--space-sm); align-items: flex-end;
   margin-top: var(--space-lg); padding: 0.4rem 0.4rem 0.4rem 1rem;
-  background: var(--color-surface); -webkit-backdrop-filter: var(--glass-blur); backdrop-filter: var(--glass-blur);
+  background: var(--color-surface); -webkit-backdrop-filter: blur(26px) saturate(1.6); backdrop-filter: blur(26px) saturate(1.6);
   border: var(--hairline) solid var(--color-rim); border-radius: 1.6rem; box-shadow: 0 16px 40px var(--color-shadow);
 }
 body[data-page="hidden"] main > form:last-of-type:has(textarea) textarea { border: 0; min-height: 2.75rem; height: 2.75rem; box-shadow: none; background: transparent; }
